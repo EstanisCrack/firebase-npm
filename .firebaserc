@@ -1,5 +1,15 @@
 {
   "projects": {
     "default": "teak-alloy-426016-b4"
-  }
+  },
+  "targets": {
+    "teak-alloy-426016-b4": {
+      "hosting": {
+        "test-vite-npm": [
+          "sitetwo-77abc"
+        ]
+      }
+    }
+  },
+  "etags": {}
 }
