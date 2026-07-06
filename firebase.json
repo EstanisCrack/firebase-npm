@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "target": "test-vite-npm",
     "public": "dist",
     "ignore": [
       "firebase.json",
